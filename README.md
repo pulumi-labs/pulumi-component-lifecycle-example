@@ -20,4 +20,6 @@ resources:
       # Component properties here
 ```
 
-> [!NOTE] This code is an example. It is part of [Pulumi's documentation](https://pulumi.com/docs) and not meant to be a production-ready component.
+> [!NOTE]
+> This code is an example. It is part of [Pulumi's documentation](https://pulumi.com/docs) and not meant to be a production-ready component.
+
