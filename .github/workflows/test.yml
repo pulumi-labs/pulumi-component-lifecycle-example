@@ -23,7 +23,6 @@ jobs:
         with:
           organization: ${{ env.PULUMI_ORG }}
           requested-token-type: urn:pulumi:token-type:access_token:organization
-          scope: admin
       - name: Configure AWS Credentials
         uses: aws-actions/configure-aws-credentials@v4
         with:
