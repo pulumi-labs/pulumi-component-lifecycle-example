@@ -40,8 +40,8 @@ outputs:
 
 Publish to Private registry:
 
-Run the "Tag Release" workflow, either in the GitHub UI, or via the `gh` commandline tool:
+Run the "Release" workflow, either in the GitHub UI, or via the `gh` commandline tool:
 ```bash
-gh workflow run tag.yml
+gh workflow run release.yml
 ```
 
