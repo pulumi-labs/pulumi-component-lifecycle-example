@@ -34,7 +34,7 @@ jobs:
         with:
           command: preview
           stack-name: ${{ env.PULUMI_ORG }}/static-page-integration-test/dev
-          workdir: tests/integration
+          work-dir: tests/integration
           upsert: true
         # env:
         #   PULUMI_ACCESS_TOKEN: ${{ secrets.PULUMI_ACCESS_TOKEN }}
