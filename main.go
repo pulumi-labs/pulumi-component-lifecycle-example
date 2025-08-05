@@ -25,7 +25,7 @@ func main() {
 
 func provider() (p.Provider, error) {
 	return infer.NewProviderBuilder().
-		WithNamespace("example.com").
+		WithNamespace("example").
 		WithComponents(
 			infer.ComponentF(NewStaticPage),
 		).

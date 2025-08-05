@@ -1,0 +1,12 @@
+name: static-page-integration-test
+description: A minimal Pulumi YAML program
+runtime: yaml
+packages:
+  static-page-component: ../..
+resources:
+  my-static-page:
+    type: static-page-component:StaticPage
+    properties:
+      indexContent: "test content"
+outputs:
+  endpoint: ${my-static-page.endpoint}

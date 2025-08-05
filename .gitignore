@@ -1,0 +1,4 @@
+tests/integration/sdks
+tests/integration/Pulumi.dev.yaml
+go.sum
+static-page-component
