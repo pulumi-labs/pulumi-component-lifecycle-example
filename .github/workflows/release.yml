@@ -48,7 +48,7 @@ jobs:
           echo "version=$VERSION" >> $GITHUB_OUTPUT
 
       # Publish if this is a tag push.
-      - name: Publish Component to Pulumi Org
+      - name: Publish Component to Private Repository
         if: github.event_name == 'push'
         run: |
           echo "Publishing latest component version to the ${{ env.PULUMI_ORG }} Pulumi org."
