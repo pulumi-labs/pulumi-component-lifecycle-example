@@ -33,7 +33,9 @@ jobs:
         uses: pulumi/actions@v6
         with:
           command: preview
-          stack-name: ${{ env.PULUMI_ORG }}/static-page-integration-test/dev 
+          stack-name: ${{ env.PULUMI_ORG }}/static-page-integration-test/dev
+          workdir: tests/integration
+          upsert: true
         # env:
         #   PULUMI_ACCESS_TOKEN: ${{ secrets.PULUMI_ACCESS_TOKEN }}
   unit-test:
