@@ -11,15 +11,37 @@ This component abstracts the complexity of setting up AWS infrastructure for sta
 
 Build the component:
 ```bash
-go build -o bin/pulumi-resource-static-page-component .
+make build
+```
+
+Test the component:
+```bash
+make unit-test
+make integration-test
 ```
 
 Use it in your Pulumi program:
+```bash
+pulumi package add https://github.com/pulumi/pulumi-component-lifecycle-example@0.1.0
+```
+
 ```yaml
+name: static-page-integration-test
+description: A minimal Pulumi YAML program
+runtime: yaml
 resources:
-  myWebsite:
+  my-static-page:
     type: static-page-component:StaticPage
     properties:
-      # Component properties here
+      indexContent: "test content"
+outputs:
+  endpoint: ${my-static-page.endpoint}
+```
+
+Publish to Private registry:
+
+Run the "Tag Release" workflow, either in the GitHub UI, or via the `gh` commandline tool:
+```bash
+gh workflow run tag.yml
 ```
 
